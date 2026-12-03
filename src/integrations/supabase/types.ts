@@ -24,6 +24,7 @@ export type Database = {
           start_date: string
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by?: string | null
@@ -70,6 +71,7 @@ export type Database = {
           updated_at: string
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           customer_id: string
@@ -142,6 +144,7 @@ export type Database = {
           referral_source: string
           start_date: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -179,6 +182,7 @@ export type Database = {
           phone: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -207,6 +211,7 @@ export type Database = {
           text: string
           time: string
         }
+        ComputedFields: never
         Insert: {
           author_name: string
           fetched_at?: string
@@ -237,6 +242,7 @@ export type Database = {
           status: Database["public"]["Enums"]["hold_status"]
           vehicle_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           end_date: string
@@ -276,6 +282,7 @@ export type Database = {
           updated_at: string | null
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           content_type?: string
           display_order?: number | null
@@ -306,6 +313,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -328,6 +336,7 @@ export type Database = {
           updated_at: string | null
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           id: string
           updated_at?: string | null
@@ -357,6 +366,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category_tag: string
           created_at?: string
@@ -403,6 +413,7 @@ export type Database = {
           role: string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           bio?: string | null
           created_at?: string | null
@@ -434,6 +445,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -493,6 +505,7 @@ export type Database = {
           video_urls: string[] | null
           why_we_chose: string | null
         }
+        ComputedFields: never
         Insert: {
           acceleration?: string | null
           category: string
